@@ -1,173 +1,147 @@
-Murilo — Vibe Coder
+<!--
+MURILO | VIBE CODER
+Minimal / Monochrome / Developer Portfolio
+-->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=200&section=header&text=MURILO.&fontSize=80&fontColor=ffffff&fontAlignY=50&animation=fadeIn"/>
-
-VIBE CODER · DEVELOPER · CREATIVE MIND
-
-Turning ideas into code.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:171717,100:333333&height=220&section=header&text=MURILO&fontSize=85&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=VIBE%20CODER%20%2F%20DEVELOPER&descSize=16&descColor=aaaaaa&descAlignY=65"/>
 
 <br/>
 
-![GitHub](https://img.shields.io/badge/GITHUB-muriloz23-white?style=flat-square&logo=github&logoColor=black) ![Instagram](https://img.shields.io/badge/INSTAGRAM-znnmrl-white?style=flat-square&logo=instagram&logoColor=black)
-
-</div>
-
-$ whoami
-python
-class Murilo:
-    def __init__(self):
-        self.name = "Murilo"
-        self.username = "muriloz23"
-        self.role = "Vibe Coder"
-
-        self.languages = [
-            "JavaScript",
-            "Python",
-            "Lua",
-            "HTML",
-            "CSS"
-        ]
-
-        self.interests = [
-            "Programming",
-            "Technology",
-            "Creative Development"
-        ]
-
-        self.mindset = "Never stop building"
-
-    def motto(self):
-        return "Turning ideas into reality."
-
-$ tech_stack
-
-<div align="center">
-
-LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=js,python,lua,html,css&theme=dark" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Turning+ideas+into+code.;Building+things+that+matter.;Always+experimenting.+Always+creating." alt="Typing animation"/>
 
 <br/><br/>
 
-TOOLS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,windows&theme=dark" />
+<a href="https://github.com/muriloz23">
+<img src="https://img.shields.io/badge/GITHUB-ffffff?style=for-the-badge&logo=github&logoColor=000000"/>
+</a>
+&nbsp;
+<a href="https://instagram.com/znnmrl">
+<img src="https://img.shields.io/badge/INSTAGRAM-ffffff?style=for-the-badge&logo=instagram&logoColor=000000"/>
+</a>
 
 </div>
 
-$ contribution_dashboard
+<br/>
 
 <div align="center">
 
-<table width="100%">
-<tr>
-<td align="center" width="50%">
-
-128+
-
-DAY STREAK
-
-</td>
-<td align="center" width="50%">
-
-365+
-
-BEST STREAK
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-2,840+
-
-CONTRIBUTIONS
-
-</td>
-<td align="center" width="50%">
-
-98%
-
-CONSISTENCY
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-1,284+
-
-COMMITS
-
-</td>
-<td align="center" width="50%">
-
-86+
-
-REPOSITORIES
-
-</td>
-</tr>
-</table>
-
-SIMULATED DATA · PERSONAL DASHBOARD
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Developer coding animation"/>
 
 </div>
 
-$ github_activity
+About me
+
+I'm Murilo, a Vibe Coder passionate about technology, programming and digital creativity.
+
+I enjoy exploring different technologies, experimenting with ideas and building things through code.
+
+Exploring new technologies and programming concepts.
+Creating digital experiences.
+Learning through experimentation.
+Turning ideas into real projects.
+
+<br/>
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/ffffff/muriloz23" width="100%" alt="GitHub contribution calendar"/>
-
-REAL PUBLIC CONTRIBUTION ACTIVITY
+<img src="https://capsule-render.vercel.app/api?type=rect&color=202020&height=2&section=header" width="85%"/>
 
 </div>
 
-$ github_trophies
+Tech stack
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=muriloz23&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10" width="100%" alt="GitHub trophies"/>
+Languages & Development
+
+<img src="https://skillicons.dev/icons?i=javascript,python,lua,html,css&theme=dark&perline=5" alt="JavaScript Python Lua HTML CSS"/>
+
+<br/><br/>
+
+Tools & Environment
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,windows&theme=dark&perline=4" alt="Git GitHub VS Code Windows"/>
 
 </div>
 
-$ contribution_snake
+<br/>
+
+GitHub activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=muriloz23&bg_color=0d0d0d&color=ffffff&line=777777&point=ffffff&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" alt="GitHub contribution activity"/>
 
 </div>
 
-$ social
+<br/>
+
+GitHub statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=muriloz23&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=aaaaaa&icon_color=ffffff&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muriloz23&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=aaaaaa"/>
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=muriloz23&theme=dark&hide_border=true&background=0d0d0d&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=aaaaaa&dates=777777"/>
+
+</div>
+
+<br/>
+
+Contribution snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
+
+</div>
+
+<br/>
+
+GitHub achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=muriloz23&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=12" width="100%" alt="GitHub achievements"/>
+
+</div>
+
+<br/>
+
+Find me around the web
 
 <div align="center">
 
 <a href="https://github.com/muriloz23">
-<img src="https://img.shields.io/badge/GITHUB-muriloz23-ffffff?style=for-the-badge&logo=github&logoColor=000000"/>
+<img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://instagram.com/znnmrl">
+<img src="https://skillicons.dev/icons?i=instagram" width="42" alt="Instagram"/>
 </a>
 
-<a href="https://instagram.com/znnmrl">
-<img src="https://img.shields.io/badge/INSTAGRAM-znnmrl-ffffff?style=for-the-badge&logo=instagram&logoColor=000000"/>
-</a>
+<br/><br/>
+
+GitHub: @muriloz23
+
+Instagram: @znnmrl
 
 </div>
 
+<br/>
+
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:333333,50:171717,100:000000&height=130&section=footer"/>
 
 LESS TALK. MORE CODE.
 
-Creating · Experimenting · Building
-
-<br/>
-
-© 2026 · MURILO — VIBE CODER
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=80&section=footer"/>
+Designed with passion · Murilo © 2026
 
 </div>
