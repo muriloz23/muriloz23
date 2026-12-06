@@ -1,8 +1,8 @@
-Fazt - Vibe Coder
+Murilo - Vibe Coder
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=180&section=header&text=Fazt.&fontSize=75&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=180&section=header&text=Murilo.&fontSize=75&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="100%"/>
 
 VIBE CODER · DEVELOPER · CREATIVE MIND
 
@@ -17,7 +17,7 @@ python
 class VibeCoder:
     def __init__(self):
         self.name = "Murilo"
-        self.alias = "Fazt"
+        self.alias = "Murilo"
         self.role = "Vibe Coder"
         self.languages = [
             "JavaScript",
@@ -48,68 +48,29 @@ $ development-tools
 
 </div>
 
-$ contribution-numbers
+$ github-stats
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="33%">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=muriloz23&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=999999&icon_color=ffffff&include_all_commits=true&rank_icon=github"/>
 
-1,284
-
-COMMITS
-
-</td>
-<td align="center" width="33%">
-
-86
-
-REPOSITORIES
-
-</td>
-<td align="center" width="33%">
-
-32
-
-PROJECTS
-
-</td>
-</tr>
-<tr>
-<td align="center" width="33%">
-
-428
-
-HOURS CODING
-
-</td>
-<td align="center" width="33%">
-
-12
-
-LANGUAGES & TOOLS
-
-</td>
-<td align="center" width="33%">
-
-∞
-
-IDEAS
-
-</td>
-</tr>
-</table>
-
-Illustrative numbers · Personal dashboard
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muriloz23&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=999999"/>
 
 </div>
 
-$ contribution-activity
+$ contribution-streak
 
 <div align="center">
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=muriloz23&bg_color=0a0a0a&color=ffffff&line=888888&point=ffffff&area=true&hide_border=true)
+<img src="https://streak-stats.demolab.com?user=muriloz23&theme=dark&hide_border=true&background=0a0a0a&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=999999&dates=777777" width="90%"/>
+
+</div>
+
+$ contribution-calendar
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/ffffff/muriloz23" width="100%" alt="GitHub contribution calendar"/>
 
 </div>
 
@@ -117,11 +78,53 @@ $ contribution-snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
 
 </div>
 
-$ social-links
+$ activity
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=muriloz23&theme=onestar&no-frame=true&no-bg=true&column=6&margin-w=10" width="100%" alt="GitHub trophies"/>
+
+</div>
+
+$ contribution-numbers
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center">
+
+1,284
+
+COMMITS · MOCKUP
+
+</td>
+<td align="center">
+
+86
+
+REPOSITORIES · MOCKUP
+
+</td>
+<td align="center">
+
+428
+
+HOURS CODING · MOCKUP
+
+</td>
+</tr>
+</table>
+
+Illustrative numbers, not live GitHub metrics.
+
+</div>
+
+$ connect
 
 <div align="center">
 
@@ -137,6 +140,8 @@ LESS TALK. MORE CODE.
 
 Creating. Experimenting. Building.
 
-Fazt - Vibe Coder © 2026
+Murilo - Vibe Coder © 2026
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=70&section=footer" width="100%"/>
 
 </div>
