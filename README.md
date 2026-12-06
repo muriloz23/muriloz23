@@ -1,24 +1,27 @@
-Murilo - Vibe Coder
+Murilo — Vibe Coder
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=180&section=header&text=Murilo.&fontSize=75&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=200&section=header&text=MURILO.&fontSize=80&fontColor=ffffff&fontAlignY=50&animation=fadeIn"/>
 
 VIBE CODER · DEVELOPER · CREATIVE MIND
 
 Turning ideas into code.
 
-![GitHub](https://img.shields.io/badge/GitHub-muriloz23-white?style=flat-square&logo=github&logoColor=black) ![Instagram](https://img.shields.io/badge/Instagram-znnmrl-white?style=flat-square&logo=instagram&logoColor=black)
+<br/>
+
+![GitHub](https://img.shields.io/badge/GITHUB-muriloz23-white?style=flat-square&logo=github&logoColor=black) ![Instagram](https://img.shields.io/badge/INSTAGRAM-znnmrl-white?style=flat-square&logo=instagram&logoColor=black)
 
 </div>
 
-$ about
+$ whoami
 python
-class VibeCoder:
+class Murilo:
     def __init__(self):
         self.name = "Murilo"
-        self.alias = "Murilo"
+        self.username = "muriloz23"
         self.role = "Vibe Coder"
+
         self.languages = [
             "JavaScript",
             "Python",
@@ -26,111 +29,132 @@ class VibeCoder:
             "HTML",
             "CSS"
         ]
-        self.focus = "Creating and experimenting"
+
+        self.interests = [
+            "Programming",
+            "Technology",
+            "Creative Development"
+        ]
+
         self.mindset = "Never stop building"
 
     def motto(self):
-        return "Turning ideas into code."
+        return "Turning ideas into reality."
 
-$ tech-stack
+$ tech_stack
 
 <div align="center">
+
+LANGUAGES
 
 <img src="https://skillicons.dev/icons?i=js,python,lua,html,css&theme=dark" />
 
-</div>
+<br/><br/>
 
-$ development-tools
-
-<div align="center">
+TOOLS
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,windows&theme=dark" />
 
 </div>
 
-$ github-stats
+$ contribution_dashboard
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=muriloz23&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=999999&icon_color=ffffff&include_all_commits=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muriloz23&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=999999"/>
-
-</div>
-
-$ contribution-streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=muriloz23&theme=dark&hide_border=true&background=0a0a0a&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=999999&dates=777777" width="90%"/>
-
-</div>
-
-$ contribution-calendar
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/ffffff/muriloz23" width="100%" alt="GitHub contribution calendar"/>
-
-</div>
-
-$ contribution-snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
-
-</div>
-
-$ activity
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=muriloz23&theme=onestar&no-frame=true&no-bg=true&column=6&margin-w=10" width="100%" alt="GitHub trophies"/>
-
-</div>
-
-$ contribution-numbers
-
-<div align="center">
-
-<table>
+<table width="100%">
 <tr>
-<td align="center">
+<td align="center" width="50%">
 
-1,284
+128+
 
-COMMITS · MOCKUP
-
-</td>
-<td align="center">
-
-86
-
-REPOSITORIES · MOCKUP
+DAY STREAK
 
 </td>
-<td align="center">
+<td align="center" width="50%">
 
-428
+365+
 
-HOURS CODING · MOCKUP
+BEST STREAK
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+2,840+
+
+CONTRIBUTIONS
+
+</td>
+<td align="center" width="50%">
+
+98%
+
+CONSISTENCY
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+1,284+
+
+COMMITS
+
+</td>
+<td align="center" width="50%">
+
+86+
+
+REPOSITORIES
 
 </td>
 </tr>
 </table>
 
-Illustrative numbers, not live GitHub metrics.
+SIMULATED DATA · PERSONAL DASHBOARD
 
 </div>
 
-$ connect
+$ github_activity
 
 <div align="center">
 
-![Instagram](https://img.shields.io/badge/Instagram-znnmrl-ffffff?style=for-the-badge&logo=instagram&logoColor=000000)
+<img src="https://ghchart.rshah.org/ffffff/muriloz23" width="100%" alt="GitHub contribution calendar"/>
 
-![GitHub](https://img.shields.io/badge/GitHub-muriloz23-ffffff?style=for-the-badge&logo=github&logoColor=000000)
+REAL PUBLIC CONTRIBUTION ACTIVITY
+
+</div>
+
+$ github_trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=muriloz23&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10" width="100%" alt="GitHub trophies"/>
+
+</div>
+
+$ contribution_snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
+
+</div>
+
+$ social
+
+<div align="center">
+
+<a href="https://github.com/muriloz23">
+<img src="https://img.shields.io/badge/GITHUB-muriloz23-ffffff?style=for-the-badge&logo=github&logoColor=000000"/>
+</a>
+
+<a href="https://instagram.com/znnmrl">
+<img src="https://img.shields.io/badge/INSTAGRAM-znnmrl-ffffff?style=for-the-badge&logo=instagram&logoColor=000000"/>
+</a>
 
 </div>
 
@@ -138,10 +162,12 @@ $ connect
 
 LESS TALK. MORE CODE.
 
-Creating. Experimenting. Building.
+Creating · Experimenting · Building
 
-Murilo - Vibe Coder © 2026
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=70&section=footer" width="100%"/>
+© 2026 · MURILO — VIBE CODER
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=80&section=footer"/>
 
 </div>
