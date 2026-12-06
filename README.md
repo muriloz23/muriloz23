@@ -1,7 +1,4 @@
-<!--
-MURILO | VIBE CODER
-Minimal / Monochrome / Developer Portfolio
--->
+ <!-- MURILO | VIBE CODER | MINIMAL DEVELOPER PORTFOLIO -->
 
 <div align="center">
 
@@ -9,7 +6,7 @@ Minimal / Monochrome / Developer Portfolio
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Turning+ideas+into+code.;Building+things+that+matter.;Always+experimenting.+Always+creating." alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Turning+ideas+into+code.;Building+things+that+matter.;Always+experimenting.+Always+creating" alt="Typing animation"/>
 
 <br/><br/>
 
@@ -21,9 +18,11 @@ Minimal / Monochrome / Developer Portfolio
 <img src="https://img.shields.io/badge/INSTAGRAM-ffffff?style=for-the-badge&logo=instagram&logoColor=000000"/>
 </a>
 
+<br/><br/>
+
 </div>
 
-<br/>
+---
 
 <div align="center">
 
@@ -31,16 +30,16 @@ Minimal / Monochrome / Developer Portfolio
 
 </div>
 
-About me
+## About me
 
-I'm Murilo, a Vibe Coder passionate about technology, programming and digital creativity.
+I'm **Murilo**, a Vibe Coder passionate about technology, programming and digital creativity.
 
 I enjoy exploring different technologies, experimenting with ideas and building things through code.
 
-Exploring new technologies and programming concepts.
-Creating digital experiences.
-Learning through experimentation.
-Turning ideas into real projects.
+- Exploring new technologies and programming concepts.
+- Creating digital experiences.
+- Learning through experimentation.
+- Turning ideas into real projects.
 
 <br/>
 
@@ -50,17 +49,17 @@ Turning ideas into real projects.
 
 </div>
 
-Tech stack
+## Tech stack
 
 <div align="center">
 
-Languages & Development
+### Languages & Development
 
 <img src="https://skillicons.dev/icons?i=javascript,python,lua,html,css&theme=dark&perline=5" alt="JavaScript Python Lua HTML CSS"/>
 
 <br/><br/>
 
-Tools & Environment
+### Tools & Environment
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,windows&theme=dark&perline=4" alt="Git GitHub VS Code Windows"/>
 
@@ -68,33 +67,33 @@ Tools & Environment
 
 <br/>
 
-GitHub activity
+## GitHub activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=muriloz23&bg_color=0d0d0d&color=ffffff&line=777777&point=ffffff&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" alt="GitHub contribution activity"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=muriloz23&bg_color=0d0d0d&color=ffffff&line=777777&point=ffffff&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" alt="GitHub contribution activity"/>
 
 </div>
 
 <br/>
 
-GitHub statistics
+## GitHub statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=muriloz23&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=aaaaaa&icon_color=ffffff&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=muriloz23&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=aaaaaa&icon_color=ffffff&rank_icon=github" alt="GitHub statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muriloz23&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=aaaaaa"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muriloz23&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=aaaaaa" alt="Most used languages"/>
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=muriloz23&theme=dark&hide_border=true&background=0d0d0d&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=aaaaaa&dates=777777"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=muriloz23&theme=dark&hide_border=true&background=0d0d0d&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=aaaaaa&dates=777777" alt="GitHub streak statistics"/>
 
 </div>
 
 <br/>
 
-Contribution snake
+## Contribution snake
 
 <div align="center">
 
@@ -104,17 +103,21 @@ Contribution snake
 
 <br/>
 
-GitHub achievements
+## GitHub achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=muriloz23&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=12" width="100%" alt="GitHub achievements"/>
+<a href="https://github.com/muriloz23?tab=achievements">
+<img src="https://img.shields.io/badge/GITHUB%20ACHIEVEMENTS-ffffff?style=for-the-badge&logo=github&logoColor=000000" alt="GitHub achievements"/>
+</a>
 
 </div>
 
 <br/>
 
-Find me around the web
+---
+
+## Find me around the web
 
 <div align="center">
 
@@ -128,9 +131,9 @@ Find me around the web
 
 <br/><br/>
 
-GitHub: @muriloz23
+**GitHub:** @muriloz23
 
-Instagram: @znnmrl
+**Instagram:** @znnmrl
 
 </div>
 
@@ -140,7 +143,7 @@ Instagram: @znnmrl
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:333333,50:171717,100:000000&height=130&section=footer"/>
 
-LESS TALK. MORE CODE.
+### LESS TALK. MORE CODE.
 
 Designed with passion · Murilo © 2026
 
